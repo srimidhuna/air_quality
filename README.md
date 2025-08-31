@@ -132,3 +132,6 @@ seaborn
 Install via:
 
 pip install pandas numpy scikit-learn xgboost matplotlib seaborn
+
+
+APP LINK: https://airquality-kcpyvcpgt6nzf8y6hdxp4r.streamlit.app/
